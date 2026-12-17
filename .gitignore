@@ -1,0 +1,6 @@
+library
+library.txt
+*.exe
+*.o
+__pycache__/
+.ipynb_checkpoints/
